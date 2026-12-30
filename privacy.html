@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C0E12">
+<title>개인정보처리방침 · 오늘의 주도주</title>
+<style>
+  :root {
+    --ground: #F5F6F8; --card: #FFFFFF; --fill: #EEF0F4;
+    --text: #111318; --quiet: #5B626D; --line: #E3E6EB; --key: #111318; --accent: #D92D20;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0C0E12; --card: #161920; --fill: rgba(255,255,255,0.08);
+      --text: #F4F5F7; --quiet: #A5ACB8; --line: rgba(255,255,255,0.10); --key: #F4F5F7; --accent: #FF6B5E;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--ground); color: var(--text);
+    font-family: Pretendard, system-ui, -apple-system, "Noto Sans KR", sans-serif; line-height: 1.65; word-break: keep-all; }
+  a { color: var(--accent); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 18px 48px; }
+  .back { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px;
+    background: var(--fill); color: var(--text); text-decoration: none; font-size: 13px; font-weight: 700; margin-bottom: 14px; }
+  h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin: 4px 0 6px; }
+  .meta { font-size: 12.5px; color: var(--quiet); margin-bottom: 18px; }
+  .card { background: var(--card); border-radius: 18px; padding: 18px; margin-bottom: 12px; }
+  h2 { font-size: 16px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h3 { font-size: 14px; font-weight: 800; margin: 12px 0 4px; }
+  p, li { font-size: 13.5px; color: var(--text); }
+  p { margin: 6px 0; }
+  ul { margin: 6px 0 6px; padding-left: 20px; }
+  li { margin: 3px 0; }
+  .quiet { color: var(--quiet); font-size: 12.5px; }
+  .highlight { background: var(--fill); border-radius: 12px; padding: 12px 14px; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 12.5px; }
+  th, td { border: 1px solid var(--line); padding: 8px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--fill); font-weight: 800; white-space: nowrap; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>개인정보처리방침</h1>
+  <div class="meta">
+    앱 이름: 오늘의 주도주 · 패키지 이름: com.todayleader.surgeapp<br>
+    운영자: 김승규 · 문의: <a href="mailto:sungkuri@gmail.com">sungkuri@gmail.com</a><br>
+    시행일: 2026년 12월 30일 · 최종 개정일: 2026년 12월 30일
+  </div>
+
+  <div class="card">
+    <h2>1. 개요</h2>
+    <p>「오늘의 주도주」(이하 “앱”)는 국장·미장의 급등 신호와 주도 테마 정보, 사용자가 직접 설정한 조건 알림을 제공하는 무료 정보 도구입니다. 운영자는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 및 Google Play 정책을 준수하기 위해 본 개인정보처리방침을 공개합니다.</p>
+    <div class="highlight">앱은 <strong>회원가입·로그인·이름·전화번호·주민등록번호를 수집하지 않습니다.</strong> 이용자가 입력한 관심종목·조건 알림·메모는 이용자 기기 안에만 저장되며 운영자 서버로 전송되지 않습니다.</div>
+  </div>
+
+  <div class="card">
+    <h2>2. 수집·이용하는 정보</h2>
+    <table>
+      <tr><th>구분</th><th>항목</th><th>수집 주체 / 목적</th></tr>
+      <tr>
+        <td>기기 내 저장<br>(앱 밖으로 전송되지 않음)</td>
+        <td>알림 ON/OFF 설정, 관심 종목(D+1 담기) 목록, 눌림·재돌파 체크, 메모, 사용자가 추가한 조건 알림(종목명·조건·메모), 마지막으로 선택한 탭·필터</td>
+        <td>기기 저장소(localStorage)에만 저장. 앱 삭제 시 함께 삭제</td>
+      </tr>
+      <tr>
+        <td>광고 (Google AdMob)</td>
+        <td>광고 ID(Android Advertising ID), IP 주소, 기기 종류·OS 버전·언어 등 광고 요청에 필요한 기기 정보, 광고 노출·클릭 기록</td>
+        <td>Google LLC의 AdMob SDK가 광고 게재·측정·부정행위 방지를 위해 자동 수집</td>
+      </tr>
+      <tr>
+        <td>푸시 알림 (Google Firebase Cloud Messaging)</td>
+        <td>FCM 등록 토큰(기기별 익명 식별자), 알림 권한 상태</td>
+        <td>급등 알림·조건 알림 발송을 위해 기기에서 발급·등록. 이용자가 알림을 끄면 등록을 해제</td>
+      </tr>
+      <tr>
+        <td>시세 데이터 요청</td>
+        <td>종목 코드만 요청(이용자 식별 정보 없음)</td>
+        <td>Yahoo Finance 공개 API에서 일봉 시세를 받아 앱에 표시</td>
+      </tr>
+    </table>
+    <p class="quiet">앱은 위치, 연락처, 사진, 마이크, 통화 기록, 문자 메시지에 접근하지 않으며 해당 권한을 요청하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>3. 정보의 이용 목적</h2>
+    <ul>
+      <li>급등 알림·테마 분석·차트 등 앱의 핵심 기능 제공 및 설정 유지</li>
+      <li>이용자가 동의한 경우 급등 종목·조건 충족 알림 발송</li>
+      <li>무료 서비스 운영을 위한 광고 게재 및 광고 성과 측정(맞춤형 광고 포함)</li>
+      <li>서비스 품질 개선을 위한 오류 진단</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. 제3자 제공 및 처리 위탁</h2>
+    <p>운영자는 이용자의 개인정보를 판매하거나 제3자에게 제공하지 않습니다. 다만 앱의 기능 제공을 위해 아래 Google 서비스를 이용하며, 해당 과정에서 위 2항의 정보가 Google LLC(미국)로 국외 이전될 수 있습니다.</p>
+    <ul>
+      <li><strong>Google AdMob</strong> — 광고 게재·측정: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">광고 기술 안내</a></li>
+      <li><strong>Google Firebase Cloud Messaging</strong> — 푸시 알림 전송: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보 안내</a></li>
+      <li><strong>Yahoo Finance 공개 API</strong> — 종목 시세 조회(이용자 정보 미전송)</li>
+    </ul>
+    <p>국외 이전: Google LLC(미국) — 이전 일시·방법: 앱 실행 중 광고 요청·푸시 등록 시 네트워크로 전송 — 보유 기간: 각 사업자의 개인정보처리방침에 따름.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. 광고 및 맞춤형 광고 설정</h2>
+    <p>앱은 Google AdMob 배너 광고와 앱 체류 시간에 따라 노출되는 전면 광고를 포함합니다.</p>
+    <ul>
+      <li>맞춤형 광고를 원하지 않는 경우: Android <code>설정 → Google → 모든 서비스 → 광고</code>에서 <strong>광고 ID 삭제/재설정</strong> 또는 <strong>맞춤형 광고 선택 해제</strong>를 설정할 수 있습니다.</li>
+      <li>광고 ID와 관련한 자세한 안내: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google 광고 설정 안내</a></li>
+      <li>유럽 경제지역(EEA)·영국 등 적용 지역에서는 Google UMP 동의 절차에 따라 동의를 받을 수 있습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>6. 보유 기간 및 파기</h2>
+    <ul>
+      <li>기기 내 저장 데이터: 이용자가 앱에서 삭제하거나 앱을 삭제할 때 즉시 파기됩니다.</li>
+      <li>FCM 등록 토큰: 알림을 끄거나 앱을 삭제할 때 해제·무효화됩니다.</li>
+      <li>광고 식별자: Google AdMob의 보유 기간 정책에 따릅니다.</li>
+      <li>운영자는 별도의 회원 데이터베이스나 서버 로그를 보유하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>7. 이용자의 권리</h2>
+    <ul>
+      <li>알림 권한은 기기 설정 또는 앱 상단의 <strong>알림 ON/OFF</strong> 버튼으로 언제든 변경할 수 있습니다.</li>
+      <li>조건 알림·관심 종목·메모는 앱의 <strong>조건 설정</strong> 탭에서 삭제할 수 있습니다.</li>
+      <li>개인정보 관련 문의·열람·삭제 요청은 <a href="mailto:sungkuri@gmail.com">sungkuri@gmail.com</a>으로 보내주시면 지체 없이 처리합니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>8. 아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다. 아동이 개인정보를 제공했다고 판단되는 경우 운영자에게 알려주시면 즉시 조치합니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>9. 안전성 확보 조치</h2>
+    <ul>
+      <li>앱과 외부 서비스 간 통신은 HTTPS로 암호화됩니다.</li>
+      <li>운영자는 이용자 기기 외의 개인정보를 보관하지 않아 유출 위험을 최소화합니다.</li>
+      <li>앱은 외부 광고·추적 목적의 자체 SDK를 AdMob 외에 추가로 포함하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>10. 투자 정보 관련 고지 (면책)</h2>
+    <p><strong>본 앱은 공개된 시세·차트·뉴스 요약 정보를 제공하는 도구이며, 특정 종목의 매수·매도 추천이나 투자 권유가 아닙니다.</strong> 앱이 표시하는 급등 종목, 재료 강도, 차트 분석, 테마 정보, 조건 알림은 정보 제공 목적의 참고 자료이며 투자 판단과 그 결과(손익)는 이용자 본인에게 있습니다. 시세 데이터는 Yahoo Finance 공개 API를 기반으로 하며 지연·오류·누락이 있을 수 있습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>11. 개인정보처리방침의 변경</h2>
+    <p>법령·서비스 변경에 따라 본 방침이 개정될 수 있으며, 개정 시 앱 내 본 페이지에 게시하고 시행일을 갱신합니다. 중요한 변경이 있는 경우 앱 공지 또는 스토어 업데이트 설명을 통해 알립니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>12. 문의처</h2>
+    <p>운영자: 김승규<br>이메일: <a href="mailto:sungkuri@gmail.com">sungkuri@gmail.com</a></p>
+    <p class="quiet">본 방침은 2026년 12월 30일부터 적용됩니다.</p>
+  </div>
+</div>
+</body>
+</html>
